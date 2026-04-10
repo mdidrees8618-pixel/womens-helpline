@@ -1,0 +1,6 @@
+cd /home/z/my-project
+git init
+git add .
+git commit -m "Women and Children's Helpline - BCA Project"
+git remote add origin https://github.com/YOUR_USERNAME/womens-helpline.git
+git push -u origin main
